@@ -9,12 +9,20 @@ body {
   padding: 3.5% !important;
 }
 
+div.preface.group{
+  margin: 1.5em;
+}
+
 div.userstuff.module{
   /* 默认font-size: 13.23px，这里是work正文字体大小 */
   font-size: 13px; 
+  /* 默认line-height: 1.5;，这里是work正文字体行高 */
+  line-height: 1.5;
 }
 
 div.summary.module{
   /* 默认font-size: 13.23px，这里是summary正文字体大小 */
   font-size: 13px;
+  /* 默认line-height: 1.5;，这里是summary正文字体行高 */
+  line-height: 1.5;
 }
