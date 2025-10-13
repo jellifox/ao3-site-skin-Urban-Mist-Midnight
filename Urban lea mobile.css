@@ -3,3 +3,18 @@ body {
   background-position: center center !important;
   background-attachment: fixed !important;
 }
+
+#main{
+  /* 正文两侧留白大小，示例3.5%是较窄留白可以自己看着调 */
+  padding: 3.5% !important;
+}
+
+div.userstuff.module{
+  /* 默认font-size: 13.23px，这里是work正文字体大小 */
+  font-size: 13px; 
+}
+
+div.summary.module{
+  /* 默认font-size: 13.23px，这里是summary正文字体大小 */
+  font-size: 13px;
+}
